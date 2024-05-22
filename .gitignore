@@ -1,0 +1,22 @@
+# MATLAB & Simulink Autosave & Cache Files
+*.slxc
+*.autosave
+*.bak
+slprj/
+*.asv
+*.m~
+*.mat~
+*.tmp
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE & Editor Temporary Files
+.idea/
+.vscode/
+*.swp
+
+# Build Artifacts & Logs
+*.log
